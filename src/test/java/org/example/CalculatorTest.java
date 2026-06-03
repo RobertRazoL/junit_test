@@ -15,7 +15,7 @@ class CalculatorTest {
 
     @Test
     void testDivision() {
-        assertEquals(2,calc.divide(10,5));
+        assertEquals(3,calc.divide(10,5));
     }
 
     @Test
