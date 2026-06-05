@@ -22,6 +22,18 @@ class CalculatorTest {
     void testDivisionByZero() {
         assertThrows(ArithmeticException.class,()->calc.divide(10,0));
     }
+    
+    @Test
+    void testSubtraction(){
+        assertEquals(4,calc.subtraction(5,1));
+    }
+
+    @Test
+    void testMultiplication(){
+        assertEquals(20,calc.multiplication(10,2));
+    }
+    
+    
 
 
 }
